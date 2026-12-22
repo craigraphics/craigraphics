@@ -1,4 +1,4 @@
-# Hey there, I'm William Craig!
+# About me
 
 I'm a senior software engineer with 15+ years building for the web. I create web apps end to end, from architecture and backend services to the interface and deployment. These days, my focus is on AI platforms, voice agents, and practical tools that make everyday work easier.
 
